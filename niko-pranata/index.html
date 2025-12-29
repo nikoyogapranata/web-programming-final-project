@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niko Yoga Pranata - Digital Product Designer & Developer</title>
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+  </head>
+  <body>
+    <div id="preloader">
+      <div class="greeting-wrapper">
+        <span id="greeting-text">Hello.</span>
+      </div>
+    </div>
+    <div id="custom-cursor"></div>
+    <!-- Navbar with white glass effect -->
+    <nav class="nav">
+      <button class="hamburger" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <a href="#hero" class="nav-logo">
+        <img src="images/pranata-logo.png" alt="Pranata Logo" />
+      </a>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#tech-stack">Stack</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#journey">Experience</a>
+        <a href="#curated">Curated</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <a href="../index.html" class="nav-back-btn"> Main Site </a>
+    </nav>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" aria-label="Back to top">
+      <img src="images/up.png" alt="Back to Top" width="20" height="20" />
+    </button>
+
+    <!-- HERO with exact gradient from reference -->
+    <section id="hero">
+      <div class="hero-socials">
+        <span class="social-line"></span>
+        <a href="https://instagram.com/nikoypranata" class="social-link">IG</a>
+        <a href="https://linkedin.com/in/nikoypranata" class="social-link"
+          >LI</a
+        >
+        <a href="#" class="social-link">GH</a>
+      </div>
+
+      <div class="hero-contact">
+        <a href="mailto:nikopranatabusiness@gmail.com" class="contact-link"
+          >ML</a
+        >
+        <a
+          href="assets/resume.pdf"
+          download="Niko_Yoga_Pranata_CV.pdf"
+          class="contact-link"
+          >CV</a
+        >
+        <a href="#contact" class="contact-link">MS</a>
+        <span class="contact-line"></span>
+      </div>
+
+      <div class="tech-marker marker-left"></div>
+      <div class="tech-marker marker-right"></div>
+
+      <div class="scroll-indicator">
+        <div class="mouse-icon">
+          <div class="wheel"></div>
+        </div>
+        <span class="scroll-text">SCROLL</span>
+      </div>
+
+      <div class="hero-corner top-left">
+        <span class="meta-label">Based in Indonesia</span>
+        <span class="meta-value" id="local-time">--:-- AM</span>
+      </div>
+
+      <div class="hero-corner top-right">
+        <span class="meta-label">Status</span>
+        <span class="meta-value">Available for work</span>
+      </div>
+
+      <div class="hero-glow"></div>
+
+      <div class="hero-image-wrapper">
+        <img
+          src="images/hero-picture.png"
+          alt="Niko Yoga Pranata"
+          class="hero-image"
+        />
+      </div>
+
+      <div class="hero-text-layer">
+        <div class="text-group left">
+          <span class="hello-tag">Hello, I'm</span>
+          <h1 class="hero-title">
+            <span class="font-industrial">NIKO YOGA</span>
+            <span class="font-artistic">Pranata</span>
+          </h1>
+        </div>
+
+        <div class="text-group right">
+          <h1 class="hero-title">
+            <span class="font-industrial">Visual Engineer</span>
+            <span class="font-artistic">
+              <span class="amp">&</span> Creative Developer
+            </span>
+          </h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="tech-marker marker-left"></div>
+      <div class="tech-marker marker-right"></div>
+      <div class="about-wrapper">
+        <span class="section-label">About Me</span>
+
+        <div class="about-grid">
+          <div class="about-hook">
+            <h2 class="hook-text">
+              I bridge the gap between
+              <span class="highlight">engineering</span> and
+              <span class="highlight">visual design</span>.
+            </h2>
+          </div>
+
+          <div class="about-details">
+            <p class="bio-text">
+              I don't just build websites; I craft digital experiences. With a
+              strong foundation in computer science and a keen eye for
+              aesthetics, I specialize in building scalable frontend
+              applications that feel natural and look exceptional.
+              <br /><br />
+              Currently, I am focused on mastering React ecosystems,
+              micro-interactions, and accessible UI patterns.
+            </p>
+
+            <div class="skills-wrapper">
+              <span class="skill-label">Competencies</span>
+              <div class="skills-list">
+                <span class="skill-pill">Frontend Dev</span>
+                <span class="skill-pill">UI/UX Design</span>
+                <span class="skill-pill">Interaction Design</span>
+                <span class="skill-pill">Motion</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech-stack">
+      <div class="tech-marker marker-left"></div>
+      <div class="tech-marker marker-right"></div>
+      <div class="stack-wrapper">
+        <div class="section-label">The Stack</div>
+
+        <div class="stack-header">
+          <h2 class="stack-headline">
+            Architecting with <span class="highlight">precision</span> <br />
+            and building with <span class="highlight">passion</span>.
+          </h2>
+          <p class="stack-subtext">
+            A curated selection of technologies I use to bring ideas to life.
+            From pixel-perfect interfaces to robust backend architectures.
+          </p>
+        </div>
+
+        <div class="stack-layout">
+          <div class="stack-category">
+            <h3 class="category-title">Frontend Core</h3>
+            <div class="category-grid">
+              <div class="tech-item">
+                <img src="images/html.png" alt="HTML5" class="tech-icon" />
+                <span class="tech-name">HTML5</span>
+              </div>
+              <div class="tech-item">
+                <img src="images/css.png" alt="CSS3" class="tech-icon" />
+                <span class="tech-name">CSS3</span>
+              </div>
+              <div class="tech-item">
+                <img
+                  src="images/javascript.png"
+                  alt="JavaScript"
+                  class="tech-icon"
+                />
+                <span class="tech-name">JavaScript</span>
+              </div>
+              <div class="tech-item">
+                <img src="images/nextjs.png" alt="Next.js" class="tech-icon" />
+                <span class="tech-name">Next.js</span>
+              </div>
+              <div class="tech-item">
+                <img src="images/react.png" alt="React" class="tech-icon" />
+                <span class="tech-name">React</span>
+              </div>
+              <div class="tech-item">
+                <img
+                  src="images/typescript.png"
+                  alt="TypeScript"
+                  class="tech-icon"
+                />
+                <span class="tech-name">TypeScript</span>
+              </div>
+              <div class="tech-item">
+                <img
+                  src="images/tailwind.png"
+                  alt="Tailwind"
+                  class="tech-icon"
+                />
+                <span class="tech-name">Tailwind</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack-category">
+            <h3 class="category-title">Backend Architecture</h3>
+            <div class="category-grid">
+              <div class="tech-item">
+                <img src="images/python.png" alt="Python" class="tech-icon" />
+                <span class="tech-name">Python</span>
+              </div>
+              <div class="tech-item">
+                <img src="images/java.png" alt="Java" class="tech-icon" />
+                <span class="tech-name">Java</span>
+              </div>
+              <div class="tech-item">
+                <img src="images/php.png" alt="PHP" class="tech-icon" />
+                <span class="tech-name">PHP</span>
+              </div>
+              <div class="tech-item">
+                <img
+                  src="images/supabase.png"
+                  alt="Supabase"
+                  class="tech-icon"
+                />
+                <span class="tech-name">Supabase</span>
+              </div>
+              <div class="tech-item">
+                <img src="images/mysql.png" alt="MySQL" class="tech-icon" />
+                <span class="tech-name">MySQL</span>
+              </div>
+              <div class="tech-item">
+                <img
+                  src="images/wordpress.png"
+                  alt="WordPress"
+                  class="tech-icon"
+                />
+                <span class="tech-name">WordPress</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack-category full-width">
+            <h3 class="category-title">
+              Design <span class="amp">&</span> Environment
+            </h3>
+            <div class="category-grid wide-grid">
+              <div class="tech-item">
+                <img src="images/figma.png" alt="Figma" class="tech-icon" />
+                <span class="tech-name">Figma</span>
+              </div>
+
+              <div class="tech-item">
+                <img src="images/git.png" alt="Git" class="tech-icon" />
+                <span class="tech-name">Git</span>
+              </div>
+
+              <div class="tech-item">
+                <img src="images/vscode.png" alt="VS Code" class="tech-icon" />
+                <span class="tech-name">VS Code</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="tech-marker marker-left"></div>
+      <div class="tech-marker marker-right"></div>
+
+      <div class="portfolio-wrapper">
+        <div class="section-label">Selected Works</div>
+
+        <div class="portfolio-header">
+          <h2 class="portfolio-headline">
+            Digital <span class="highlight">products</span> crafted with <br />
+            code and <span class="highlight">conviction</span>.
+          </h2>
+        </div>
+
+        <div class="portfolio-tabs">
+          <button class="tab-btn active" data-tab="development">
+            Development
+          </button>
+          <button class="tab-btn" data-tab="design">UI/UX Design</button>
+        </div>
+
+        <div class="tab-content active" id="development">
+          <div class="projects-grid">
+            <div class="project-card">
+              <div class="project-image-box">
+                <img
+                  src="images/web-project-3.png"
+                  alt="Jamusari TOGA Cafe Website"
+                  class="project-img"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://jamusari.com"
+                    target="_blank"
+                    class="view-btn"
+                  >
+                    View Live
+                  </a>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="p-year">2025</span>
+                  <span class="p-line"></span>
+                  <span class="p-cat">Business Website</span>
+                </div>
+                <h3 class="project-title">JAMUSARI — TOGA Café Website</h3>
+                <p class="project-desc">
+                  A modern business website for Jamusari, a TOGA (traditional
+                  herbal) café. Designed to showcase products, brand identity,
+                  and café information with a clean, user-friendly interface.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-image-box">
+                <img
+                  src="images/web-project-2.png"
+                  alt="HealthSync Medical Platform"
+                  class="project-img"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://healthsync-7.vercel.app"
+                    target="_blank"
+                    class="view-btn"
+                  >
+                    View Live
+                  </a>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="p-year">2024</span>
+                  <span class="p-line"></span>
+                  <span class="p-cat">Full Stack</span>
+                </div>
+                <h3 class="project-title">
+                  HealthSync — Digital Medical Records
+                </h3>
+                <p class="project-desc">
+                  An integrated digital medical record system featuring an AI
+                  chatbot for health consultation and early diagnosis support,
+                  improving access to healthcare information.
+                </p>
+                <div class="project-tags">
+                  <span>React</span><span>AI Chatbot</span><span>Web App</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-image-box">
+                <img
+                  src="images/web-project-1.png"
+                  alt="WeTrack Monitoring System"
+                  class="project-img"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/nikoyogapranata/wetrack"
+                    target="_blank"
+                    class="view-btn"
+                  >
+                    View Repo
+                  </a>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="p-year">2024</span>
+                  <span class="p-line"></span>
+                  <span class="p-cat">Web System</span>
+                </div>
+                <h3 class="project-title">WETRACK — Area Arrest Monitoring</h3>
+                <p class="project-desc">
+                  A web-based monitoring system designed to track and manage
+                  house or city arrest data, providing structured visualization
+                  and centralized control for monitoring purposes.
+                </p>
+                <div class="project-tags">
+                  <span>Web Monitoring</span><span>Dashboard</span
+                  ><span>Database</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="design">
+          <div class="projects-grid two-col">
+            <div class="project-card">
+              <div class="project-image-box">
+                <img
+                  src="images/design-2.png"
+                  alt="Banking App"
+                  class="project-img"
+                />
+                <div class="project-overlay">
+                  <a href="https://www.figma.com/design/cY7vOHUdtTfLDkTYDthI1n/EduNovel?node-id=0-1&t=IVfvQD2Wuah4mj02-1" target="_blank" class="view-btn">View Case Study</a>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="p-year">2023</span><span class="p-line"></span
+                  ><span class="p-cat">Mobile App</span>
+                </div>
+                <p class="project-desc">
+                  A gamified educational platform designed to transform digital
+                  learning into an interactive experience, featuring intuitive
+                  user flows and engaging visual themes to enhance student
+                  motivation.
+                </p>
+                <div class="project-tags">
+                  <span>Figma</span><span>Prototyping</span
+                  ><span>User Research</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-image-box">
+                <img
+                  src="images/design-1.png"
+                  alt="Fashion Editorial"
+                  class="project-img"
+                />
+                <div class="project-overlay">
+                  <a href="https://www.figma.com/design/1lC3PlwI4iDYafX0kIJDox/HelloCation?node-id=5-2782&t=ocBEC55iVmTVYwT8-1" target="_blank" class="view-btn">View Case Study</a>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="p-year">2025</span><span class="p-line"></span
+                  ><span class="p-cat">Web Design</span>
+                </div>
+                <p class="project-desc">
+                  A comprehensive corporate website redesign focused on
+                  modernizing brand identity, optimizing visual hierarchy, and
+                  establishing responsive, user-friendly navigation structures
+                  across all core pages.
+                </p>
+                <div class="project-tags">
+                  <span>UI Design</span><span>Art Direction</span
+                  ><span>Typography</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey">
+      <div class="tech-marker marker-left"></div>
+      <div class="tech-marker marker-right"></div>
+
+      <div class="journey-wrapper">
+        <div class="section-label">Trajectory</div>
+
+        <div class="journey-header">
+          <h2 class="journey-headline">
+            Professional <span class="highlight">Evolution</span>
+          </h2>
+        </div>
+
+        <div class="center-timeline">
+          <div class="timeline-spine"></div>
+
+          <div class="timeline-row">
+            <div class="t-date left">
+              <span class="t-year">2025</span>
+              <span class="t-month">Sept 2025 &mdash; Present</span>
+            </div>
+            <div class="t-logo-box">
+              <img
+                src="images/journey-logo-1.png"
+                alt="Jamusari"
+                class="t-logo"
+              />
+            </div>
+            <div class="t-content right">
+              <h3 class="t-role">Web Developer</h3>
+              <span class="t-company">Jamusari Cafe</span>
+              <p class="t-desc">
+                Engineered the official brand platform using WordPress. Managed
+                full-stack deployment, SEO strategy, and the "Modern Jamu"
+                digital identity.
+              </p>
+              <div class="t-tags">
+                <span>WordPress</span><span>SEO</span><span>Full Stack</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-row reverse">
+            <div class="t-content left">
+              <h3 class="t-role">Teaching Assistant</h3>
+              <span class="t-company">Islamic University of Indonesia</span>
+              <p class="t-desc">
+                Assessed student assignments for the
+                <strong>Software Engineering</strong> course. Provided
+                constructive feedback to prevent recurring errors and
+                facilitated understanding of core concepts.
+              </p>
+              <div class="t-tags">
+                <span>Mentorship</span><span>Code Review</span
+                ><span>Soft. Eng</span>
+              </div>
+            </div>
+            <div class="t-logo-box">
+              <img src="images/journey-logo-3.png" alt="UII" class="t-logo" />
+            </div>
+            <div class="t-date right">
+              <span class="t-year">2025</span>
+              <span class="t-month">Mar 2025 &mdash; Aug 2025</span>
+            </div>
+          </div>
+
+          <div class="timeline-row">
+            <div class="t-date left">
+              <span class="t-year">2025</span>
+              <span class="t-month">Mar 2025 &mdash; Aug 2025</span>
+            </div>
+            <div class="t-logo-box">
+              <img src="images/journey-logo-3.png" alt="UII" class="t-logo" />
+            </div>
+            <div class="t-content right">
+              <h3 class="t-role">Laboratory Assistant</h3>
+              <span class="t-company">Islamic University of Indonesia</span>
+              <p class="t-desc">
+                Supporting 30+ students in
+                <strong>Data Structures & Algorithms</strong>. Conducting weekly
+                lab sessions, grading coding assignments, and providing hands-on
+                guidance for algorithmic logic.
+              </p>
+              <div class="t-tags">
+                <span>Algorithms</span><span>C++</span
+                ><span>Lab Instruction</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-row reverse">
+            <div class="t-content left">
+              <h3 class="t-role">UI/UX Designer</h3>
+              <span class="t-company">HelloCation Korea</span>
+              <p class="t-desc">
+                Led the corporate website redesign. Established a new visual
+                hierarchy, modernized layouts, and optimized the user journey
+                using Figma.
+              </p>
+              <div class="t-tags">
+                <span>Figma</span><span>Web Design</span><span>Branding</span>
+              </div>
+            </div>
+            <div class="t-logo-box">
+              <img
+                src="images/journey-logo-2.png"
+                alt="HelloCation"
+                class="t-logo"
+              />
+            </div>
+            <div class="t-date right">
+              <span class="t-year">2025</span>
+              <span class="t-month">Mar 2025 &mdash; Aug 2025</span>
+            </div>
+          </div>
+
+          <div class="timeline-row">
+            <div class="t-date left">
+              <span class="t-year">2025</span>
+              <span class="t-month">Oct 2024 &mdash; Feb 2025</span>
+            </div>
+            <div class="t-logo-box">
+              <img
+                src="images/journey-logo-2.png"
+                alt="HelloCation"
+                class="t-logo"
+              />
+            </div>
+            <div class="t-content right">
+              <h3 class="t-role">IT Support Specialist</h3>
+              <span class="t-company">HelloCation Korea</span>
+              <p class="t-desc">
+                Managed technical operations for live broadcasts and analyzed
+                social engagement metrics to drive content strategy.
+              </p>
+              <div class="t-tags">
+                <span>Broadcasting</span><span>Analytics</span
+                ><span>Support</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="curated">
+      <div class="tech-marker marker-left"></div>
+      <div class="tech-marker marker-right"></div>
+
+      <div class="curated-wrapper">
+        <div class="section-label">Lifestyle</div>
+
+        <div class="curated-header">
+          <h2 class="curated-headline">
+            Fueling creativity with <br />
+            <span class="highlight">movement</span> and
+            <span class="highlight">melody</span>.
+          </h2>
+        </div>
+
+        <div class="curated-grid">
+          <div class="curated-card hobbies-card">
+            <div class="card-title-wrap">
+              <h3 class="card-title">Offline Mode</h3>
+              <span class="card-subtitle">Interests & Passions</span>
+            </div>
+
+            <ul class="hobby-list">
+              <li class="hobby-item">
+                <span class="hobby-icon">
+                  <img src="images/run.png" alt="Running" />
+                </span>
+                <div class="hobby-info">
+                  <span class="hobby-name">Running</span>
+                  <span class="hobby-desc">Pace & Endurance</span>
+                </div>
+              </li>
+              <li class="hobby-item">
+                <span class="hobby-icon">
+                  <img src="images/football.png" alt="Football" />
+                </span>
+                <div class="hobby-info">
+                  <span class="hobby-name">Football</span>
+                  <span class="hobby-desc">Team Strategy</span>
+                </div>
+              </li>
+              <li class="hobby-item">
+                <span class="hobby-icon">
+                  <img src="images/gym.png" alt="Gym" />
+                </span>
+                <div class="hobby-info">
+                  <span class="hobby-name">Gym</span>
+                  <span class="hobby-desc">Strength Training</span>
+                </div>
+              </li>
+              <li class="hobby-item">
+                <span class="hobby-icon">
+                  <img src="images/drawing.png" alt="Drawing" />
+                </span>
+                <div class="hobby-info">
+                  <span class="hobby-name">Drawing</span>
+                  <span class="hobby-desc">Visual Sketching</span>
+                </div>
+              </li>
+              <li class="hobby-item">
+                <span class="hobby-icon">
+                  <img src="images/game.png" alt="Gaming" />
+                </span>
+                <div class="hobby-info">
+                  <span class="hobby-name">Gaming</span>
+                  <span class="hobby-desc">Racing & RPGs</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="curated-card music-card">
+            <div class="card-title-wrap">
+              <h3 class="card-title">On Rotation</h3>
+              <span class="card-subtitle">Coding Soundtrack</span>
+            </div>
+
+            <div class="spotify-embed">
+              <iframe
+                style="border-radius: 12px"
+                src="https://open.spotify.com/embed/playlist/6QoIX0bhlAdQM6ivEifMUh?si=TzihmlZnS9-KOiwOtBXnQg&pi=GXBEZ6q0TKSAG?utm_source=generator"
+                width="100%"
+                height="100%"
+                frameborder="0"
+                allowfullscreen=""
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"
+              >
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="tech-marker marker-left"></div>
+      <div class="tech-marker marker-right"></div>
+
+      <div class="contact-wrapper">
+        <div class="section-label">Get in Touch</div>
+
+        <div class="contact-content">
+          <h2 class="contact-headline">
+            Have a vision in mind? <br />
+            Let’s make it <span class="highlight">reality</span>.
+          </h2>
+
+          <a href="mailto:hello@nikoyogapranata.com" class="huge-email">
+            <span class="email-text">nikoyogapranata@gmail.com</span>
+            <span class="email-arrow">↗</span>
+          </a>
+
+          <p class="contact-sub">
+            Currently available for freelance projects and<br />
+            open to full-time opportunities.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer id="footer">
+      <div class="tech-marker marker-left-bottom"></div>
+      <div class="tech-marker marker-right-bottom"></div>
+
+      <div class="footer-wrapper">
+        <div class="footer-top">
+          <div class="footer-info">
+            <span class="footer-label">Designed & Built by</span>
+            <h3 class="footer-name">Niko Yoga Pranata</h3>
+            <span class="footer-year"
+              >© <span id="current-year"></span> Edition</span
+            >
+          </div>
+
+          <div class="footer-socials">
+            <span class="footer-label">Connect</span>
+            <div class="social-list">
+              <a
+                href="https://instagram.com/nikoypranata"
+                target="_blank"
+                class="f-link"
+                >Instagram</a
+              >
+              <a
+                href="https://linkedin.com/in/nikoypranata"
+                target="_blank"
+                class="f-link"
+                >LinkedIn</a
+              >
+              <a
+                href="https://github.com/nikoypranata"
+                target="_blank"
+                class="f-link"
+                >GitHub</a
+              >
+              <a href="mailto:nikopranatabusiness@gmail.com" class="f-link"
+                >Email</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <h1 class="giant-signature">NIKO PRANATA</h1>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script/script.js"></script>
+  </body>
+</html>

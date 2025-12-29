@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Final Project | Web Programming</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+  </head>
+  <body>
+    <!-- ======================================================
+         1. Ambient Background Effects
+         ====================================================== -->
+    <div class="ambient-light light-1"></div>
+    <div class="ambient-light light-2"></div>
+    <div class="ambient-light light-3"></div>
+
+    <!-- ======================================================
+         2. Navigation Bar
+         ====================================================== -->
+    <nav class="glass-nav">
+      <div class="nav-content">
+        <a href="index.html" class="brand">Team Taka</a>
+
+        <div class="nav-links">
+          <a href="#journey">The Timeline</a>
+          <a href="#brief">The Brief</a>
+          <a href="#project">The Architecture</a>
+        </div>
+
+        <a href="#team" class="nav-btn">Meet The Team</a>
+      </div>
+    </nav>
+
+    <!-- ======================================================
+         3. Hero Section
+         ====================================================== -->
+    <header class="hero">
+      <div class="hero-container">
+        <span class="pill-tag">Final Project 2025</span>
+        <h1 class="hero-title">Bridging Code<br />Across Borders.</h1>
+        <p class="hero-sub">
+          A collaborative web programming showcase by students of the
+          <strong>UII x NXU Double Degree Program</strong>.
+        </p>
+        <div class="hero-tech-stack">
+          <span class="tech-pill">HTML5</span>
+          <span class="tech-pill">CSS3</span>
+          <span class="tech-pill">JavaScript (ES6+)</span>
+        </div>
+      </div>
+
+      <div class="scroll-simple">Scroll to Explore ↓</div>
+
+      <div class="progressive-blur-bottom"></div>
+    </header>
+
+    <main>
+      <!-- ======================================================
+           4. Academic Journey Section
+           ====================================================== -->
+      <section id="journey" class="content-section">
+        <div class="section-header">
+          <span class="section-tag">01 — TIMELINE</span>
+          <h2>The Academic Journey</h2>
+          <p>From Yogyakarta to Nanjing: Bridging two worlds of code.</p>
+        </div>
+
+        <div class="journey-grid">
+          <div class="glass-card journey-card">
+            <div class="card-top">
+              <div class="card-badge">SEMESTERS 1-4</div>
+              <h3>Universitas Islam Indonesia</h3>
+              <p class="location">Yogyakarta, Indonesia 🇮🇩</p>
+              <p class="desc">
+                The foundation years focused on core Computer Science theory,
+                mathematical logic, and object-oriented programming principles.
+              </p>
+            </div>
+
+            <div class="courses-container">
+              <span class="mini-label">CORE MODULES</span>
+              <div class="course-tags">
+                <span>Data Structures</span>
+                <span>Algorithms</span>
+                <span>Java OOP</span>
+                <span>Database Systems</span>
+                <span>Software Engineering</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="journey-connector">
+            <div class="plane-icon">
+              <img src="images/plane.png" alt="Plane" class="plane-img" />
+            </div>
+
+            <span class="distance">4,500 KM</span>
+          </div>
+
+          <div class="glass-card journey-card active-location">
+            <div class="card-top">
+              <div class="card-badge highlight">SEMESTERS 5-8 (CURRENT)</div>
+              <h3>Nanjing Xiaozhuang University</h3>
+              <p class="location">Nanjing, China 🇨🇳</p>
+              <p class="desc">
+                The specialization phase focusing on advanced application
+                development, AI integration, and cross-cultural technical
+                implementation.
+              </p>
+            </div>
+
+            <div class="courses-container">
+              <span class="mini-label">CURRENT ENROLLMENT</span>
+              <div class="course-tags">
+                <span>Web Programming</span>
+                <span>Understanding China</span>
+                <span>Database</span>
+                <span>Mandarin (HSK)</span>
+                <span>Robotics</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================
+           5. Project Brief Section
+           ====================================================== -->
+      <section id="brief" class="content-section">
+        <div class="section-header">
+          <span class="section-tag">02 — THE BRIEF</span>
+          <h2>Final Project Mandate</h2>
+          <p>The official academic requirements set forth by the lecturer.</p>
+        </div>
+
+        <div class="glass-panel split-panel-container">
+          <div class="panel-half left-half">
+            <span class="label">CORE OBJECTIVES</span>
+            <h3>Web Portfolio Development</h3>
+            <p>
+              The primary goal is to design and develop a comprehensive website
+              that serves as a personal portfolio or resume.
+            </p>
+            <ul class="clean-list highlight-list">
+              <li>
+                <strong>Individual Contribution:</strong> Every group member
+                must create their own distinct webpage.
+              </li>
+              <li>
+                <strong>Required Content:</strong> Portfolios must cover "Growth
+                Experience" and "Hobbies."
+              </li>
+              <li>
+                <strong>Group Structure:</strong> Consolidated into a single
+                group submission.
+              </li>
+            </ul>
+          </div>
+
+          <div class="panel-half right-half">
+            <span class="label">EVALUATION DELIVERABLES (60%)</span>
+            <h3>Submission Requirements</h3>
+
+            <div class="deliverable-item">
+              <div class="icon-box">
+                <img src="images/icon-doc.png" alt="PDF" />
+              </div>
+              <div class="del-info">
+                <h4>Technical Report (PDF)</h4>
+                <p>Process documentation. Naming: <code>ID_Name.pdf</code>.</p>
+              </div>
+            </div>
+
+            <div class="deliverable-item">
+              <div class="icon-box">
+                <img src="images/icon-code.png" alt="Code" />
+              </div>
+              <div class="del-info">
+                <h4>Source Code (ZIP)</h4>
+                <p>Complete project files organized by the Team Leader.</p>
+              </div>
+            </div>
+
+            <div class="deliverable-item">
+              <div class="icon-box">
+                <img src="images/icon-ppt.png" alt="PPT" />
+              </div>
+              <div class="del-info">
+                <h4>Presentation (PPT)</h4>
+                <p>Live demonstration of modules and source code.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================
+           6. Project Architecture Section
+           ====================================================== -->
+      <section id="project" class="content-section">
+        <div class="section-header">
+          <span class="section-tag">03 — ARCHITECTURE</span>
+          <h2>Hub & Spoke Model</h2>
+          <p>A modular file structure for independent development.</p>
+        </div>
+
+        <div class="architecture-container">
+          <div class="hub-layer">
+            <div class="structure-card hub-card">
+              <span class="struct-badge">MAIN ENTRY</span>
+              <h3>The Hub</h3>
+              <code class="path">/index.html</code>
+              <p>The central directory that links to all member portfolios.</p>
+            </div>
+          </div>
+
+          <div class="arch-connector">
+            <div class="vertical-line"></div>
+            <div class="horizontal-bar"></div>
+          </div>
+
+          <div class="spokes-grid">
+            <div class="structure-card spoke-card">
+              <span class="struct-badge">MODULE A</span>
+              <h3>Niko's Spoke</h3>
+              <code class="path">/niko/index.html</code>
+              <p>Independent directory with isolated assets.</p>
+            </div>
+
+            <div class="structure-card spoke-card">
+              <span class="struct-badge">MODULE B</span>
+              <h3>Nasa's Spoke</h3>
+              <code class="path">/nasa/index.html</code>
+              <p>Independent directory with isolated assets.</p>
+            </div>
+
+            <div class="structure-card spoke-card">
+              <span class="struct-badge">MODULE C</span>
+              <h3>Fawwaz's Spoke</h3>
+              <code class="path">/fawwaz/index.html</code>
+              <p>Independent directory with isolated assets.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================
+           7. Team Showcase Section
+           ====================================================== -->
+      <section id="team" class="content-section">
+        <div class="section-header">
+          <span class="section-tag">04 — THE SQUAD</span>
+          <h2>Meet The Developers</h2>
+          <p>Explore the individual portfolios engineered by our team.</p>
+        </div>
+
+        <div class="team-showcase-grid">
+          <a href="niko-pranata/index.html" class="glass-card showcase-card">
+            <div class="preview-window">
+              <img
+                src="images/niko-preview.png"
+                alt="Niko's Hero Section"
+                class="hero-screen"
+              />
+              <div class="overlay-btn">Visit Site ↗</div>
+            </div>
+
+            <div class="dev-content">
+              <div class="dev-header">
+                <div class="dev-meta">
+                  <h3>Niko Yoga Pranata</h3>
+                  <span class="cn-name">林宇辰</span>
+                </div>
+              </div>
+
+              <div class="dev-details">
+                <p class="theme-desc">
+                  <strong>Theme:</strong> "Industrial Editorial". A
+                  sophisticated, monochromatic fusion of raw technical
+                  structures and elegant, magazine-style typography.
+                </p>
+                <div class="uni-ids">
+                  <span>UII: 23523267</span>
+                  <span>NXU: L25020019</span>
+                </div>
+              </div>
+            </div>
+          </a>
+
+          <a href="member2_folder/index.html" class="glass-card showcase-card">
+            <div class="preview-window">
+              <img
+                src="images/fawwaz-preview.jpg"
+                alt="Fawwaz's Hero Section"
+                class="hero-screen"
+              />
+              <div class="overlay-btn">Visit Site ↗</div>
+            </div>
+
+            <div class="dev-content">
+              <div class="dev-header">
+                <div class="dev-meta">
+                  <h3>Fawwaz Akbar Wibowo</h3>
+                  <span class="cn-name">方伟博</span>
+                </div>
+              </div>
+
+              <div class="dev-details">
+                <p class="theme-desc">
+                  <strong>Theme:</strong> "Functional Monochrome". A clean,
+                  sharp interface purpose-built for clarity and ease of use,
+                  featuring a monochromatic palette with a pop of pink-red.
+                </p>
+                <div class="uni-ids">
+                  <span>UII: 23523160</span>
+                  <span>NXU: L25020032</span>
+                </div>
+              </div>
+            </div>
+          </a>
+
+          <a href="member3_folder/index.html" class="glass-card showcase-card">
+            <div class="preview-window">
+              <img
+                src="images/nasa-preview.jpg"
+                alt="Member 3 Hero"
+                class="hero-screen"
+              />
+              <div class="overlay-btn">Visit Site ↗</div>
+            </div>
+
+            <div class="dev-content">
+              <div class="dev-header">
+                <div class="dev-meta">
+                  <h3>Syahrun Nasai Ichwan</h3>
+                  <span class="cn-name">沈赛文</span>
+                </div>
+              </div>
+
+              <div class="dev-details">
+                <p class="theme-desc">
+                  <strong>Theme:</strong> "Warm Industrial". A bold,
+                  experimental fusion of raw industrial design principles and
+                  warm earthy tones, creating a technically sophisticated yet
+                  approachable aesthetic.
+                </p>
+                <div class="uni-ids">
+                  <span>UII: 23523181</span>
+                  <span>NXU: L25020023</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================================================
+         8. Footer
+         ====================================================== -->
+    <footer class="cinematic-footer">
+      <div class="footer-watermark">TAKA</div>
+
+      <div class="footer-content">
+        <div class="footer-nav">
+          <a href="#journey" class="hover-link">Timeline</a>
+          <span class="separator">/</span>
+          <a href="#brief" class="hover-link">Brief</a>
+          <span class="separator">/</span>
+          <a href="#project" class="hover-link">Architecture</a>
+          <span class="separator">/</span>
+          <a href="#team" class="hover-link">Squad</a>
+        </div>
+
+        <div class="footer-brand">
+          <p>Designed by Team Taka in Nanjing.</p>
+        </div>
+
+        <div class="footer-legal">
+          <div class="left-legal">© 2025 Double Degree Program.</div>
+          <div class="right-legal">
+            UII 🇮🇩 <span class="dot">•</span> NXU 🇨🇳
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="script/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,115 @@
+/final-project
+│
+├── file-structure.py
+├── images
+├── niko-pranata
+│   ├── a.txt
+│   ├── images
+│   │   ├── a.png
+│   │   ├── aqualink.png
+│   │   ├── css.png
+│   │   ├── cursor.png
+│   │   ├── drawing.png
+│   │   ├── favicon.png
+│   │   ├── figma.png
+│   │   ├── football.png
+│   │   ├── game.png
+│   │   ├── git.png
+│   │   ├── github.png
+│   │   ├── gym.png
+│   │   ├── hero-picture-2.png
+│   │   ├── hero-picture.png
+│   │   ├── html.png
+│   │   ├── instagram.png
+│   │   ├── java.png
+│   │   ├── javascript.png
+│   │   ├── linkedin.png
+│   │   ├── mysql.png
+│   │   ├── nextjs.png
+│   │   ├── photography1.jpg
+│   │   ├── php.png
+│   │   ├── pranata-logo.png
+│   │   ├── profile.png
+│   │   ├── python.png
+│   │   ├── react.png
+│   │   ├── right-arrow.png
+│   │   ├── run.png
+│   │   ├── select.png
+│   │   ├── supabase.png
+│   │   ├── tailwind.png
+│   │   ├── tailwind2.png
+│   │   ├── typescript.png
+│   │   ├── up.png
+│   │   ├── vscode.png
+│   │   ├── web-project-1.png
+│   │   ├── wetrack.png
+│   │   ├── wordpress.png
+│   │   └── work.png
+│   ├── index.html
+│   ├── package.json
+│   ├── script
+│   │   └── script.js
+│   ├── style
+│   │   └── style.css
+│   ├── v1
+│   │   ├── index.html
+│   │   ├── script
+│   │   │   └── script.js
+│   │   └── style
+│   │       └── style.css
+│   ├── v2
+│   │   ├── images
+│   │   │   ├── a.png
+│   │   │   ├── aqualink.png
+│   │   │   ├── hero-picture-2.png
+│   │   │   ├── hero-picture.png
+│   │   │   ├── instagram.png
+│   │   │   ├── linkedin.png
+│   │   │   ├── pranata-logo.png
+│   │   │   ├── profile.png
+│   │   │   ├── wetrack.png
+│   │   │   └── work.png
+│   │   ├── index.html
+│   │   ├── script
+│   │   │   └── script.js
+│   │   └── style
+│   │       └── style.css
+│   └── v3
+│       ├── a.txt
+│       ├── images
+│       │   ├── a.png
+│       │   ├── aqualink.png
+│       │   ├── css.png
+│       │   ├── favicon.png
+│       │   ├── figma.png
+│       │   ├── github.png
+│       │   ├── hero-picture-2.png
+│       │   ├── hero-picture.png
+│       │   ├── html.png
+│       │   ├── instagram.png
+│       │   ├── java.png
+│       │   ├── javascript.png
+│       │   ├── linkedin.png
+│       │   ├── mysql.png
+│       │   ├── nextjs.png
+│       │   ├── photography1.jpg
+│       │   ├── php.png
+│       │   ├── pranata-logo.png
+│       │   ├── profile.png
+│       │   ├── python.png
+│       │   ├── react.png
+│       │   ├── supabase.webp
+│       │   ├── tailwind.png
+│       │   ├── tailwind2.png
+│       │   ├── typescript.png
+│       │   ├── up.png
+│       │   ├── wetrack.png
+│       │   ├── wordpress.png
+│       │   └── work.png
+│       ├── index.html
+│       ├── script
+│       │   └── script.js
+│       └── style
+│           └── style.css
+├── script
+└── style
