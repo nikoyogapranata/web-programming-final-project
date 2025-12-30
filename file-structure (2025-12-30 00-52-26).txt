@@ -1,0 +1,201 @@
+/web-programming-final-project
+│
+├── .git
+│   ├── FETCH_HEAD
+│   ├── HEAD
+│   ├── config
+│   ├── description
+│   ├── hooks
+│   │   ├── applypatch-msg.sample
+│   │   ├── commit-msg.sample
+│   │   ├── fsmonitor-watchman.sample
+│   │   ├── post-update.sample
+│   │   ├── pre-applypatch.sample
+│   │   ├── pre-commit.sample
+│   │   ├── pre-merge-commit.sample
+│   │   ├── pre-push.sample
+│   │   ├── pre-rebase.sample
+│   │   ├── pre-receive.sample
+│   │   ├── prepare-commit-msg.sample
+│   │   ├── push-to-checkout.sample
+│   │   ├── sendemail-validate.sample
+│   │   └── update.sample
+│   ├── index
+│   ├── info
+│   │   └── exclude
+│   ├── logs
+│   │   ├── HEAD
+│   │   └── refs
+│   │       ├── heads
+│   │       │   └── main
+│   │       └── remotes
+│   │           └── origin
+│   │               └── HEAD
+│   ├── objects
+│   │   ├── info
+│   │   └── pack
+│   │       ├── pack-f190f8947f167935908b68a28d5b98ef681913f8.idx
+│   │       ├── pack-f190f8947f167935908b68a28d5b98ef681913f8.pack
+│   │       └── pack-f190f8947f167935908b68a28d5b98ef681913f8.rev
+│   ├── packed-refs
+│   └── refs
+│       ├── heads
+│       │   └── main
+│       ├── remotes
+│       │   └── origin
+│       │       └── HEAD
+│       └── tags
+├── README.md
+├── fawwaz
+│   ├── assets
+│   │   ├── fonts
+│   │   │   ├── DePixelSchmal.ttf
+│   │   │   ├── Pixelout.ttf
+│   │   │   └── Raleway.ttf
+│   │   └── images
+│   │       ├── 2.png
+│   │       ├── 3.png
+│   │       ├── 4.png
+│   │       ├── 6.png
+│   │       ├── 7.png
+│   │       ├── 8.png
+│   │       ├── 9.png
+│   │       ├── affinity.png
+│   │       ├── ai.png
+│   │       ├── css.png
+│   │       ├── figma.png
+│   │       ├── fwz3.png
+│   │       ├── html.png
+│   │       ├── instagram.png
+│   │       ├── java.png
+│   │       ├── js.png
+│   │       ├── logo.png
+│   │       ├── logosvg.svg
+│   │       ├── php.png
+│   │       ├── profile.png
+│   │       └── ps.png
+│   ├── css
+│   │   └── styles.css
+│   ├── index.html
+│   └── js
+│       └── main.js
+├── file-structure (2025-12-11 20-13-24).txt
+├── file-structure (2025-12-27 23-08-08).txt
+├── file-structure.py
+├── images
+│   ├── favicon.png
+│   ├── fawwaz-preview.jpg
+│   ├── icon-code.png
+│   ├── icon-doc.png
+│   ├── icon-ppt.png
+│   ├── nasa-preview.jpg
+│   ├── niko-preview.png
+│   └── plane.png
+├── index.html
+├── niko-pranata
+│   ├── assets
+│   │   ├── fonts
+│   │   │   ├── Inter
+│   │   │   │   ├── Inter-Black.woff2
+│   │   │   │   ├── Inter-BlackItalic.woff2
+│   │   │   │   ├── Inter-Bold.woff2
+│   │   │   │   ├── Inter-BoldItalic.woff2
+│   │   │   │   ├── Inter-ExtraBold.woff2
+│   │   │   │   ├── Inter-ExtraBoldItalic.woff2
+│   │   │   │   ├── Inter-ExtraLight.woff2
+│   │   │   │   ├── Inter-ExtraLightItalic.woff2
+│   │   │   │   ├── Inter-Italic.woff2
+│   │   │   │   ├── Inter-Light.woff2
+│   │   │   │   ├── Inter-LightItalic.woff2
+│   │   │   │   ├── Inter-Medium.woff2
+│   │   │   │   ├── Inter-MediumItalic.woff2
+│   │   │   │   ├── Inter-Regular.woff2
+│   │   │   │   ├── Inter-SemiBold.woff2
+│   │   │   │   ├── Inter-SemiBoldItalic.woff2
+│   │   │   │   ├── Inter-Thin.woff2
+│   │   │   │   ├── Inter-ThinItalic.woff2
+│   │   │   │   ├── InterDisplay-Black.woff2
+│   │   │   │   ├── InterDisplay-BlackItalic.woff2
+│   │   │   │   ├── InterDisplay-Bold.woff2
+│   │   │   │   ├── InterDisplay-BoldItalic.woff2
+│   │   │   │   ├── InterDisplay-ExtraBold.woff2
+│   │   │   │   ├── InterDisplay-ExtraBoldItalic.woff2
+│   │   │   │   ├── InterDisplay-ExtraLight.woff2
+│   │   │   │   ├── InterDisplay-ExtraLightItalic.woff2
+│   │   │   │   ├── InterDisplay-Italic.woff2
+│   │   │   │   ├── InterDisplay-Light.woff2
+│   │   │   │   ├── InterDisplay-LightItalic.woff2
+│   │   │   │   ├── InterDisplay-Medium.woff2
+│   │   │   │   ├── InterDisplay-MediumItalic.woff2
+│   │   │   │   ├── InterDisplay-Regular.woff2
+│   │   │   │   ├── InterDisplay-SemiBold.woff2
+│   │   │   │   ├── InterDisplay-SemiBoldItalic.woff2
+│   │   │   │   ├── InterDisplay-Thin.woff2
+│   │   │   │   ├── InterDisplay-ThinItalic.woff2
+│   │   │   │   ├── InterVariable-Italic.woff2
+│   │   │   │   ├── InterVariable.woff2
+│   │   │   │   └── inter.css
+│   │   │   └── PlayfairDisplay
+│   │   │       ├── PlayfairDisplay-Black.ttf
+│   │   │       ├── PlayfairDisplay-BlackItalic.ttf
+│   │   │       ├── PlayfairDisplay-Bold.ttf
+│   │   │       ├── PlayfairDisplay-BoldItalic.ttf
+│   │   │       ├── PlayfairDisplay-ExtraBold.ttf
+│   │   │       ├── PlayfairDisplay-ExtraBoldItalic.ttf
+│   │   │       ├── PlayfairDisplay-Italic.ttf
+│   │   │       ├── PlayfairDisplay-Medium.ttf
+│   │   │       ├── PlayfairDisplay-MediumItalic.ttf
+│   │   │       ├── PlayfairDisplay-Regular.ttf
+│   │   │       ├── PlayfairDisplay-SemiBold.ttf
+│   │   │       └── PlayfairDisplay-SemiBoldItalic.ttf
+│   │   └── resume.pdf.pdf
+│   ├── images
+│   │   ├── css.png
+│   │   ├── cursor.png
+│   │   ├── design-1.png
+│   │   ├── design-2.png
+│   │   ├── drawing.png
+│   │   ├── favicon.png
+│   │   ├── figma.png
+│   │   ├── football.png
+│   │   ├── game.png
+│   │   ├── git.png
+│   │   ├── github.png
+│   │   ├── gym.png
+│   │   ├── hero-picture.png
+│   │   ├── html.png
+│   │   ├── instagram.png
+│   │   ├── java.png
+│   │   ├── javascript.png
+│   │   ├── journey-logo-1.png
+│   │   ├── journey-logo-2.png
+│   │   ├── journey-logo-3.png
+│   │   ├── linkedin.png
+│   │   ├── mysql.png
+│   │   ├── nextjs.png
+│   │   ├── php.png
+│   │   ├── pranata-logo.png
+│   │   ├── python.png
+│   │   ├── react.png
+│   │   ├── right-arrow.png
+│   │   ├── run.png
+│   │   ├── select.png
+│   │   ├── supabase.png
+│   │   ├── tailwind.png
+│   │   ├── typescript.png
+│   │   ├── up.png
+│   │   ├── vscode.png
+│   │   ├── web-project-1.png
+│   │   ├── web-project-2.png
+│   │   ├── web-project-3.png
+│   │   ├── wetrack.png
+│   │   └── wordpress.png
+│   ├── index.html
+│   ├── script
+│   │   └── script.js
+│   └── style
+│       └── style.css
+├── script
+│   └── script.js
+└── style
+    └── style.css

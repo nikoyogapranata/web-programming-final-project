@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Shen Sai Wen - Informatics Student at Oxford University of Indonesia">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <title>Portfolio - Shen Sai Wen</title>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <a href="../index.html" class="home-button" aria-label="Return to main portfolio page">
+            <span>← HOME</span>
+        </a>
+        <div class="brand">
+            <a href="../index.html" aria-label="Return to main page">沈赛文</a>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Header -->
+        <header class="header" id="home">
+            <div class="header-background">
+                <div class="floating-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                </div>
+            </div>
+            <div class="header-content">
+                <div class="profile-img-wrapper fade-in">
+                    <img src="assets/cat.jpeg" alt="Profile picture of Shen Sai Wen" class="profile-img">
+                </div>
+                <div class="profile profile-content fade-in-delay">
+                    <h1>Welcome to My Portfolio</h1>
+                    <h2>Shen Sai Wen</h2>
+                    <p>Informatics Student at University Islam of Indonesia (UII)<br>I am a passionate programmer who loves to create and innovate through code</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/dizscat/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="https://github.com/dizscat/" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/syahrun-ichwan-0a6802282/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                    </div>
+                    <a href="#projects" class="cta-button">View My Work</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- About -->
+        <section id="about" aria-labelledby="about-heading">
+            <div class="container">
+                <h2 id="about-heading" class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="lead">I am a passionate programmer who loves to create and innovate through code.</p>
+                        <p>I'm a web developer and software engineer who enjoys building things that people love to use</p>
+                        <p>Currently focusing on Web developer and software engineer passionate about creating digital experiences that just work<br>
+                            I specialize in building responsive applications with clean code and user-friendly interfaces. Always exploring new technologies and better ways to solve problems</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" aria-labelledby="skills-heading">
+            <div class="container">
+                <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card" data-skill="html">
+                        <div class="skill-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                <polyline points="2 17 12 22 22 17"></polyline>
+                                <polyline points="2 12 12 17 22 12"></polyline>
+                            </svg>
+                        </div>
+                        <h3>HTML5</h3>
+                        <p>Semantic markup & accessibility</p>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-progress="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="css">
+                        <div class="skill-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3>CSS3</h3>
+                        <p>Modern layouts & animations</p>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-progress="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="js">
+                        <div class="skill-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <p>Interactive web applications</p>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-progress="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="react">
+                        <div class="skill-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                            </svg>
+                        </div>
+                        <h3>React</h3>
+                        <p>Component-based development</p>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-progress="75"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" aria-labelledby="projects-heading">
+            <div class="container">
+                <h2 id="projects-heading" class="section-title">My Projects</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                </div>
+                <div class="project-cards">
+                    <article class="card" data-category="web">
+                        <div class="card-image">
+                            <img src="assets/images/Saber.png" alt="E-commerce Website - Online shopping platform with modern UI">
+                            <div class="card-overlay">
+                                <a href="#" class="view-project" aria-label="View E-commerce Website project">View Project</a>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <span class="card-tag">Web Development</span>
+                            <h3>SABER</h3>
+                            <p>Online learning platform for students and teachers.</p>
+                            <div class="card-tech">
+                                <span>Java</span>
+                                <span>PHP/SQL</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card" data-category="mobile">
+                        <div class="card-image">
+                            <img src="assets/images/Pepan.jpeg" alt="Peduli Pangan App - Cross-platform task management application">
+                            <div class="card-overlay">
+                                <a href="#" class="view-project" aria-label="View Task Manager App project">View Project</a>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <span class="card-tag">Mobile App</span>
+                            <h3>Task Manager App</h3>
+                            <p>Cross-platform task management application with real-time synchronization.</p>
+                            <div class="card-tech">
+                                <span>HTML</span>
+                                <span>Firebase</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card" data-category="design">
+                        <div class="card-image">
+                            <img src="assets/images/Taty.jpeg" alt="Brand Identity Design - Complete branding package">
+                            <div class="card-overlay">
+                                <a href="#" class="view-project" aria-label="View Brand Identity Design project">View Project</a>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <span class="card-tag">UI/UX Design</span>
+                            <h3>Taty</h3>
+                            <p>Complete brand identity package including logo, color palette, and style guide.</p>
+                            <div class="card-tech">
+                                <span>Figma</span>
+                                <span>Illustrator</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <h2 id="contact-heading" class="section-title">Get in Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Let's work together</h3>
+                        <p>Have a project in mind? Feel free to reach out. I'm always open to discussing new projects and creative ideas.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                                <span><a href="mailto:syahrunichwan@gmail.com">syahrunichwan@gmail.com</a></span>
+                            </div>
+                            <div class="contact-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <span>Yogyakarta, Indonesia</span>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Name <span class="required" aria-label="required">*</span></label>
+                            <input type="text" id="name" name="name" required aria-required="true" placeholder="Your name">
+                            <span class="error-message" role="alert"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email <span class="required" aria-label="required">*</span></label>
+                            <input type="email" id="email" name="email" required aria-required="true" placeholder="your.email@example.com">
+                            <span class="error-message" role="alert"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject <span class="required" aria-label="required">*</span></label>
+                            <input type="text" id="subject" name="subject" required aria-required="true" placeholder="What's this about?">
+                            <span class="error-message" role="alert"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message <span class="required" aria-label="required">*</span></label>
+                            <textarea id="message" name="message" required aria-required="true" placeholder="Tell me about your project..."></textarea>
+                            <span class="error-message" role="alert"></span>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-loading">Sending...</span>
+                        </button>
+                        <div class="form-status" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <p>Designed & Developed with <span class="heart" aria-label="love">❤️</span> by <a href="https://www.instagram.com/dizskat/" target="_blank" rel="noopener noreferrer">Nasai</a></p>
+                <p>&copy; 2024 All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" aria-label="Scroll to top" title="Scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
